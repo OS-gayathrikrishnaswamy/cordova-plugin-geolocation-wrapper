@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+            id="cordova-plugin-geolocation-wrapper"
+            version="1.0.0">
+        <name>Geolocation Wrapper</name>
+        <description>Cordova Geolocation plugin wrapper with Capacitor-compatible API</description>
+        <license>MIT</license>
+        
+        <engines>
+            <engine name="cordova" version=">=9.0.0"/>
+        </engines>
+        
+        <!-- Depend on the standard Cordova geolocation plugin -->
+        <dependency id="cordova-plugin-geolocation" version="^4.1.0" />
+        
+        <!-- JavaScript interface -->
+        <js-module src="www/geolocation.js" name="GeolocationWrapper">
+            <clobbers target="cordova.plugins.geolocation" />
+        </js-module>
+    </plugin>
+    

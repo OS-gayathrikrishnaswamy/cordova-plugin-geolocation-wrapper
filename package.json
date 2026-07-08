@@ -1,0 +1,15 @@
+{
+      "name": "cordova-plugin-geolocation-wrapper",
+      "version": "1.0.0",
+      "description": "Cordova Geolocation plugin wrapper with Capacitor-compatible API",
+      "cordova": {
+        "id": "cordova-plugin-geolocation-wrapper",
+        "platforms": []
+      },
+      "keywords": [
+        "cordova",
+        "geolocation",
+        "ecosystem:cordova"
+      ],
+      "license": "MIT"
+    }
